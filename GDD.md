@@ -24,39 +24,35 @@ Stanley
 * really concerned for the safety of his flowers
 
 Donkey Kong
-
 * hangs off a pair of vines
 * starts each stage by shaking the beehives, which causes a swarm of bees to come out
 * then he starts his descent to bottom of the vines
 * as the stages increases, his speed of descent increases 
 
 Bees
+* comes out of their hives and targets the flowers
+* should they reach the flowers, they lift them off and take them away to the top of the screen
+* if they’re hit by the bug spray with the flower at hand, the bee dies and drops the flower
+* point is gained if they die, and even more points are rewarded if killed with a flower
 
-o	comes out of their hives and targets the flowers
-o	should they reach the flowers, they lift them off and take them away to the top of the screen
-o	if they’re hit by the bug spray with the flower at hand, the bee dies and drops the flower
-o	point is gained if they die, and even more points are rewarded if killed with a flower
+Flower
+* There are 5 of them sitting on the ground of the greenhouse
+* If they survive by the end of the stage, bonus points are awarded per flower
+* Should one be stolen, the next stages will maintain the same number
+* The count will go back 5 if all remaining flowers are stolen
 
-
--	Flower
-
-o	There are 5 of them sitting on the ground of the greenhouse
-o	If they survive by the end of the stage, bonus points are awarded per flower
-o	Should one be stolen, the next stages will maintain the same number
-o	The count will go back 5 if all remaining flowers are stolen
-
--	Caterpillar
-
-o	They’ll appear in later stages (stage 4 and beyond)
-o	Starts at the sides of the screen on a tree, then climbs down a vine form the tree to the platforms 
-o	They slow down Stanley if they make contact
-o	Immune to bug spray
+Caterpillar
+* They’ll appear in later stages (stage 4 and beyond)
+* Starts at the sides of the screen on a tree, then climbs down a vine form the tree to the platforms 
+* They slow down Stanley if they make contact
+* Immune to bug spray
 
 Controls
 -	A / D or Left / Right: movement of Stanley
 -	Z or Left Click: shoots bugs spray
 -	W or Up: Jump
 -	S or Down: Goes down through platform
+-	Space: Shoot Spray
 
 Game Modes
 -	In the Menu, there are four modes: 1 Player Game A or B, and 2 Player A or B
