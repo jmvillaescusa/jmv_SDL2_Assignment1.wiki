@@ -18,9 +18,10 @@ Gameplay
 
 Characters & Environments
 -	Stanley
-
 o	he is an exterminator
+
 o	wields a bug spray that pushes Donkey Kong upwards and kills off insects
+
 o	really concerned for the safety of his flowers
 
 -	Donkey Kong
