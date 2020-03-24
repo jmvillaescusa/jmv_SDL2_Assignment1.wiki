@@ -17,6 +17,7 @@ Gameplay
 -	Each life is lost when Donkey Kong reaches the bottom of the vines or when all flowers are stolen
 
 Characters & Environments
+
 Stanley
 * he is an exterminator
 * wields a bug spray that pushes Donkey Kong upwards and kills off insects
