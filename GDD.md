@@ -23,14 +23,14 @@ Stanley
 * wields a bug spray that pushes Donkey Kong upwards and kills off insects
 * really concerned for the safety of his flowers
 
--	Donkey Kong
+Donkey Kong
 
-o	hangs off a pair of vines
-o	starts each stage by shaking the beehives, which causes a swarm of bees to come out
-o	then he starts his descent to bottom of the vines
-o	as the stages increases, his speed of descent increases 
+* hangs off a pair of vines
+* starts each stage by shaking the beehives, which causes a swarm of bees to come out
+* then he starts his descent to bottom of the vines
+* as the stages increases, his speed of descent increases 
 
--	Bees
+Bees
 
 o	comes out of their hives and targets the flowers
 o	should they reach the flowers, they lift them off and take them away to the top of the screen
