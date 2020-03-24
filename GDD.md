@@ -49,7 +49,6 @@ Caterpillar
 
 Controls
 -	A / D or Left / Right: movement of Stanley
--	Z or Left Click: shoots bugs spray
 -	W or Up: Jump
 -	S or Down: Goes down through platform
 -	Space: Shoot Spray
