@@ -1,13 +1,13 @@
-Overview
+## Overview
 -	Genre: Arcade / Shoot-em-up
 -	Target: Everyone
 -	Platforms: Arcade Cabinets
 -	Players: Single or Two-Players (taking turns)
 
-Premise
+## Premise
 -	Donkey Kong 3 stars Stanley, an exterminator. Donkey Kong has taken over his greenhouse and it is up to Stanley – and his trusty bug spray – to stop the ape from stirring up insects that are going to destroy his flowers.
 
-Gameplay
+## Gameplay
 -	The objective is to score points by completing a stage and killing insects losing all 3 lives
 -	There are three levels – each with a different layout of the greenhouse – which repeat in a fixed sequence
 -	At the center of the screen, Donkey Kong is hanging off the vines, irritating the beehives on each side of him which caused a swarm of bees to come out and towards Stanley’s flowers
@@ -16,7 +16,7 @@ Gameplay
 -	Each stage is completed when Donkey Kong is pushed to the top of the screen
 -	Each life is lost when Donkey Kong reaches the bottom of the vines or when all flowers are stolen
 
-Characters & Environments
+## Characters & Environments
 
 Stanley
 * he is an exterminator
@@ -47,13 +47,13 @@ Caterpillar
 * They slow down Stanley if they make contact
 * Immune to bug spray
 
-Controls
+## Controls
 -	A / D or Left / Right: movement of Stanley
 -	W or Up: Jump
 -	S or Down: Goes down through platform
 -	Space: Shoot Spray
 
-Game Modes
+## Game Modes
 -	In the Menu, there are four modes: 1 Player Game A or B, and 2 Player A or B
 -	In 2 Players, each takes turn after a life lost
 -	Game B is a harder version of Game A
