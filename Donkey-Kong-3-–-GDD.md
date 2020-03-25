@@ -17,6 +17,8 @@
 -	Each life is lost when Donkey Kong reaches the bottom of the vines or when all flowers are stolen
 
 ## Mechanics
+### Scoring
+-	ad
 
 ## Characters & Environments
 
