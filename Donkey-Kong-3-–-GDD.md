@@ -23,6 +23,8 @@
 -	But, killing them while they're holding a flower grants more points **(500)**
 -	Clearing a stage also rewards points **(1000)**
 -	There are 5 flowers at the start of the game, each rewarding bonus points for clearing a stage **(50 * number of remaining flowers on screen)**
+## Winning Condition
+-	
 
 # Characters & Environments
 
