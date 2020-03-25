@@ -18,7 +18,9 @@
 
 # Mechanics
 ## Scoring
--	ad
+-	The scoring system of this port is going to differ from the Arcade version
+-	Killing bugs will grant points **(300)**
+-	But, killing them while they're holding a flower grants more points **(500)**
 
 # Characters & Environments
 
