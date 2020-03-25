@@ -16,6 +16,8 @@
 -	Each stage is completed when Donkey Kong is pushed to the top of the screen
 -	Each life is lost when Donkey Kong reaches the bottom of the vines or when all flowers are stolen
 
+## Mechanics
+
 ## Characters & Environments
 
 **Stanley**
@@ -57,3 +59,9 @@
 -	In the Menu, there are four modes: 1 Player Game A or B, and 2 Player A or B
 -	In 2 Players, each takes turn after a life lost
 -	Game B is a harder version of Game A
+
+## Porting to Mobile
+-	Current Version: 0.1.0
+-	Platform to port: Android
+-	Controls: button layout
+-	Engine: Unity
