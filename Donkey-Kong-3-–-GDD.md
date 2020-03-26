@@ -88,4 +88,3 @@
 -	In the Menu, there are four modes: 1 Player Game A or B, and 2 Player A or B
 -	In 2 Players, each takes turn after a life lost
 -	Game B is a harder version of Game A
--	** For the mobile port, there is only one game mode **
