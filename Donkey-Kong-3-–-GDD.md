@@ -34,7 +34,9 @@
 -	If he reaches this point, he'll climb to the top of the screen, thus completing the stage
 -	The new stage starts with DK in the same initial position on the vines with increased climb downward speed and decreased hit stun
 ## Losing Condition
--	
+-	Should DK reach the bottom of the of the vines (by his hands), the player loses a life and restarts the level
+-	IF the player reaches 0 lives, then it's game over
+-	Finally it will go back to the title screen, allowing the player to start a new run
 
 # Characters & Environments
 
