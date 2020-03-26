@@ -30,6 +30,10 @@
 -	Clearing a stage also rewards points **(1000)**
 -	There are 5 flowers at the start of the game, each rewarding bonus points for clearing a stage **(50 * number of remaining flowers on screen)**
 ## Winning Condition
+-	To clear the stage, push DK to the top of the vines he's holding
+-	If he reaches this point, he'll climb to the top of the screen, thus completing the stage
+-	The new stage starts with DK in the same initial position on the vines with increased climb downward speed and decreased hit stun
+## Losing position
 -	
 
 # Characters & Environments
