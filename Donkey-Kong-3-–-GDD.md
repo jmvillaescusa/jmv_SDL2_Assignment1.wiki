@@ -68,6 +68,15 @@
 * They slow down Stanley if they make contact
 * Immune to bug spray
 
+# Sounds & SFX
+* Theme Music
+* Shoot Spray
+* Enemy Dying
+* Dk Getting Hit
+* Behive Shaking (when level starts)
+* Clear Stage
+* Player Dying
+
 # Controls
 -	A / D or Left / Right: movement of Stanley
 -	W or Up: Jump
