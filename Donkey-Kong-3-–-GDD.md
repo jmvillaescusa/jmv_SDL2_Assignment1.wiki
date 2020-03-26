@@ -4,6 +4,12 @@
 -	Platforms: Arcade Cabinets
 -	Players: Single or Two-Players (taking turns)
 
+# Porting to Mobile
+-	Current Version: 0.1.0
+-	Platform to port: Android
+-	Controls: button layout
+-	Engine: Unity
+
 # Premise
 -	Donkey Kong 3 stars Stanley, an exterminator. Donkey Kong has taken over his greenhouse and it is up to Stanley – and his trusty bug spray – to stop the ape from stirring up insects that are going to destroy his flowers.
 
@@ -67,9 +73,3 @@
 -	In the Menu, there are four modes: 1 Player Game A or B, and 2 Player A or B
 -	In 2 Players, each takes turn after a life lost
 -	Game B is a harder version of Game A
-
-# Porting to Mobile
--	Current Version: 0.1.0
--	Platform to port: Android
--	Controls: button layout
--	Engine: Unity
