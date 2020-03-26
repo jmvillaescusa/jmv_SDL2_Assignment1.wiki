@@ -33,7 +33,7 @@
 -	To clear the stage, push DK to the top of the vines he's holding
 -	If he reaches this point, he'll climb to the top of the screen, thus completing the stage
 -	The new stage starts with DK in the same initial position on the vines with increased climb downward speed and decreased hit stun
-## Losing position
+## Losing Condition
 -	
 
 # Characters & Environments
