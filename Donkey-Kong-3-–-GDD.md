@@ -8,6 +8,7 @@
 -	Platform to port: Android
 -	Controls: button layout
 -	Engine: Unity
+-	There is only one game mode
 
 # Premise
 -	Donkey Kong 3 stars Stanley, an exterminator. Donkey Kong has taken over his greenhouse and it is up to Stanley – and his trusty bug spray – to stop the ape from stirring up insects that are going to destroy his flowers.
