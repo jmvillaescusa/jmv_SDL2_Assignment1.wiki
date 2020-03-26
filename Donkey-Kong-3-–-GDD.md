@@ -68,7 +68,7 @@
 * They slow down Stanley if they make contact
 * Immune to bug spray
 
-# Sounds & SFX
+# Music & SFX
 * Theme Music
 * Shoot Spray
 * Enemy Dying
